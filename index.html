@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexiform & Asgard | Picking Bible</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏗️ Flexiform & Asgard Picking Bible</h1>
+        <p>Your complete guide to identifying and picking shed parts. Click on a shed to view its details.</p>
+    </header>
+
+    <main>
+        <!--- Shed Selection Gallery -->
+        <div class="shed-gallery">
+            <div class="shed-card" onclick="showDetails('gladiator')">
+                <img src="https://www.flexiform.co.uk/wp-content/uploads/2021/09/6x4-Overlap-Apex-Shed-1-1-430x286.jpg" alt="Flexiform Gladiator Shed">
+                <h3>Flexiform Gladiator</h3>
+            </div>
+
+            <div class="shed-card" onclick="showDetails('sentry')">
+                <img src="https://www.flexiform.co.uk/wp-content/uploads/2021/09/10x8-Double-Door-Pent-Shed-1-430x286.jpg" alt="Flexiform Sentry Shed">
+                <h3>Flexiform Sentry</h3>
+            </div>
+
+            <div class="shed-card" onclick="showDetails('asgard')">
+                <img src="https://www.asgardsss.co.uk/wp-content/uploads/2021/09/7x5-Metal-Shed-1-430x286.jpg" alt="Asgard Secure Shed">
+                <h3>Asgard Secure Shed</h3>
+            </div>
+
+            <div class="shed-card" onclick="showDetails('vents')">
+                <img src="https://www.flexiform.co.uk/wp-content/uploads/2021/09/Ventilation-Panel-430x286.jpg" alt="Ventilation Panels">
+                <h3>Ventilation Panels</h3>
+            </div>
+        </div>
+
+        <!--- Detailed View Section (initially hidden) -->
+        <div id="detail-view" class="detail-view" style="display: none;">
+            <button onclick="hideDetails()">← Back to All Sheds</button>
+            <div id="detail-content"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Created for Flexiform Picking Team. Always refer to official assembly guides for part codes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
